@@ -65,13 +65,13 @@ flowchart LR
 
 ## Roadmap
 
-- [x] Install Proxmox VE
-- [x] Deploy Wazuh all-in-one
-- [x] Enroll Ubuntu Server as a Wazuh agent
-- [ ] Deploy OPNsense and move the lab to an isolated network
-- [ ] Set up Suricata as an IDS and integrate it with Wazuh
-- [ ] Run attack scenarios and publish write-ups
-- [ ] Upgrade hardware (more RAM or a dedicated mini PC)
+- [Done] Install Proxmox VE
+- [Done] Deploy Wazuh all-in-one
+- [Done] Enroll Ubuntu Server as a Wazuh agent
+- [WIP] Deploy OPNsense and move the lab to an isolated network
+- [WIP] Set up Suricata as an IDS and integrate it with Wazuh
+- [WIP] Run attack scenarios and publish write-ups
+- [WIP] Upgrade hardware (more RAM or a dedicated mini PC)
 
 ## Attack scenarios
 
